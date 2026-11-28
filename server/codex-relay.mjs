@@ -15,7 +15,7 @@ import os from "node:os";
 import readline from "node:readline";
 
 const SERVER_NAME = "codex-relay";
-const SERVER_VERSION = "0.1.0";
+const SERVER_VERSION = "1.0.0";
 const SUPPORTED_PROTOCOLS = ["2025-11-25", "2025-06-18", "2025-03-26", "2024-11-05"];
 const FALLBACK_PROTOCOL = "2025-06-18";
 

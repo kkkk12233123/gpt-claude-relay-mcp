@@ -1,6 +1,6 @@
 {
   "name": "gpt-claude-relay-mcp",
-  "version": "0.1.0",
+  "version": "1.0.0",
   "description": "Claude Code から OpenAI Codex CLI を MCP 経由で操作するリレーサーバーと、議論モード / 委任モードのスキル（API キー不要）",
   "type": "module",
   "private": true,
